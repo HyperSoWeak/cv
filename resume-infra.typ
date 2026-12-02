@@ -38,44 +38,44 @@
   title: "Google · Software Engineering Intern (Android Platform)",
   location: "Banqiao, Taiwan",
   date: "Jun 2026 – Sep 2026",
-  description: "Modernized Android Accessibility Menu, used by 15 million users worldwide.",
+  description: "Modernized the Android Accessibility Menu, used by 15 million users worldwide.",
 )
 #resume-item[
   - Authored the engineering design document and migrated the legacy Java service to Kotlin and Jetpack Compose, enabling host-side JVM testing of core service logic
-  - Built a custom Compose grid aligning multi-line labels across extreme font scales on phones, foldables, and tablets
-  - Partnered with UX/PM to implement accessible shortcut customization with drag-and-drop, tap-to-move, and TalkBack support
+  - Built a custom Compose grid to align multi-line labels across accessibility font sizes on phones, foldables, and tablets
+  - Collaborated with UX and product teams to support shortcut customization through drag-and-drop, tap-to-move, and TalkBack
 ]
 
 #resume-entry(
   title: "NTU CSIE Council · Software Engineer & System Administrator",
   location: "Taipei, Taiwan",
   date: "Apr 2024 – Present",
-  description: "Developed council web services and administered Proxmox VE infrastructure.",
+  description: "Developed web services and maintained the student council's Proxmox VE infrastructure.",
   title-link: "https://github.com/NTUCSIECouncil",
 )
 #resume-item[
-  - Migrated the Proxmox host from a three-disk ZFS stripe to an NVMe mirror with 12 minutes of VM downtime
-  - Designed a multi-tenant VPS platform sharing one public IP using nftables and HAProxy, with firewall isolation and anti-spoofing
-  - Automated tenant VM provisioning with cloud-init and Git-tracked configuration, including SSH keys and ZFS quotas
+  - Improved storage fault tolerance by migrating the Proxmox host from a ZFS stripe to an NVMe mirror
+  - Designed a multi-tenant VPS platform with shared public IP routing via nftables and HAProxy, tenant isolation, and anti-spoofing
+  - Automated tenant VM provisioning from version-controlled configuration using cloud-init, with SSH keys and storage quotas
 ]
 
 #resume-entry(
   title: "Sophion AI · Creator & Lead Engineer",
   location: "Remote",
   date: "Jan 2026 – Present",
-  description: "Built and operated an AI education platform for 3,000+ students.",
+  description: "Built and operated an AI-powered education platform supporting 3,000+ students.",
 )
 #resume-item[
-  - Built registration and operations workflows for course selection, transportation, meal planning, and automatic scheduling
-  - Developed a multi-tenant LINE Bot platform for student questions and AI-generated solutions
-  - Operated Dockerized services with GitHub Actions CI, automated database migrations, and daily offsite PostgreSQL backups
+  - Developed registration, course selection, and logistics workflows with automatic schedule generation
+  - Built a multi-tenant LINE bot platform where students submit questions and receive AI-generated solutions
+  - Maintained Dockerized services with CI testing, automated database migrations, and daily offsite PostgreSQL backups
 ]
 
 #resume-entry(
   title: "Teaching Assistant · Data Structures and Algorithms",
   location: "NTU CSIE",
   date: "Mar 2025 – Jun 2025",
-  description: "Designed assignments, verified exam problems, and guided students in algorithm design and debugging.",
+  description: "Designed assignments, validated exam problems, and helped students with algorithm design and debugging.",
 )
 
 = Projects
@@ -88,20 +88,20 @@
   title-link: "https://github.com/OwoJudge-Team/OwoJudge",
 )
 #resume-item[
-  - Implemented problem rendering, submission handling, ranking, rejudging, and assignment workflows
-  - Developed administrative interfaces and tools for problem authoring and assignment management
+  - Implemented problem rendering, submission processing, ranking, and rejudging workflows
+  - Built instructor tools for problem authoring and assignment management
 ]
 
 #resume-entry(
   title: "Cringe Coder Bros",
   location: "Taipei, Taiwan",
   date: "May 2025 – Jul 2025",
-  description: "Led a 15-member team developing a Godot educational game for the NTU CSIE Camp.",
+  description: "Led a 15-member team to develop an educational game in Godot for the NTU CSIE Camp.",
   title-link: "https://github.com/CSIE-Challenge/Challenge2025",
 )
 #resume-item[
-  - Implemented gameplay and UI systems, with APIs for 100+ students to control game characters through code
-  - Established Git workflow and CI to support team collaboration and code quality
+  - Built gameplay and UI systems and designed APIs enabling 100+ students to control game characters through code
+  - Established a shared Git workflow and CI checks for team development
 ]
 
 = Skills
@@ -118,5 +118,5 @@
   title: "Academic Director · NTU CSIE Council",
   location: "Taipei, Taiwan",
   date: "Aug 2025 – Aug 2026",
-  description: "Organized freshmen ICPC contests, ran technical workshops, and maintained student council infrastructure.",
+  description: "Organized freshman programming contests, led technical workshops, and maintained council infrastructure.",
 )
