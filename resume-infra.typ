@@ -66,11 +66,9 @@
   description: "Built and operated an AI education platform for 3,000+ students.",
 )
 #resume-item[
-  - Operated Dockerized services on Railway with health checks and automated database migrations
-  - Automated builds, unit tests, and Playwright E2E tests with GitHub Actions
+  - Operated Dockerized services on Railway with automated migrations and GitHub Actions CI for builds, unit tests, and E2E tests
   - Automated daily PostgreSQL backups with offsite copies and failure alerts
   - Reclaimed 29 GB of PostgreSQL storage by addressing TOAST bloat
-  - Implemented structured logging with trace correlation and secret redaction for a multi-tenant LINE Bot
 ]
 
 #resume-entry(
@@ -91,6 +89,18 @@
 )
 #resume-item[
   - Implemented submission handling, ranking, rejudging, and assignment management tools for instructors
+]
+
+#resume-entry(
+  title: "Cringe Coder Bros",
+  location: "Taipei, Taiwan",
+  date: "May 2025 – Jul 2025",
+  description: "Led a 15-member team developing a Godot educational game for the NTU CSIE Camp.",
+  title-link: "https://github.com/CSIE-Challenge/Challenge2025",
+)
+#resume-item[
+  - Designed APIs for 100+ students to control game characters through code
+  - Established Git workflow and CI to support team collaboration and code quality
 ]
 
 = Skills
