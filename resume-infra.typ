@@ -107,10 +107,9 @@
 = Skills
 
 #resume-item[
-  - *Languages:* C/C++, Python, TypeScript, Kotlin, Bash
-  - *Systems & Networking:* Linux, Proxmox VE, ZFS, systemd, nftables, HAProxy, Nginx, Tailscale
-  - *Development:* React/Next.js, Node.js, Express, PostgreSQL, Redis, Android SDK/AOSP, Jetpack Compose, Godot
-  - *Containers & Automation:* Docker, Docker Compose, GitHub Actions, cloud-init
+  - *Languages:* C/C++, Python, TypeScript, Kotlin, Java, Rust, Bash
+  - *Frameworks & Data:* Android SDK/AOSP, Jetpack Compose, React/Next.js, Express, PostgreSQL
+  - *Systems & Tools:* Linux, Docker, Proxmox VE, Git, GitHub Actions
 ]
 
 = Activities
