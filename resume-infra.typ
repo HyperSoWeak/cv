@@ -42,6 +42,7 @@
 )
 #resume-item[
   - Authored the engineering design document and migrated the legacy Java service to Kotlin and Jetpack Compose, enabling host-side JVM testing of core service logic
+  - Built a custom Compose grid aligning multi-line labels across extreme font scales on phones, foldables, and tablets
   - Partnered with UX/PM to implement accessible shortcut customization with drag-and-drop, tap-to-move, and TalkBack support
 ]
 
@@ -49,12 +50,11 @@
   title: "NTU CSIE Council · Software Engineer & System Administrator",
   location: "Taipei, Taiwan",
   date: "Apr 2024 – Present",
-  description: "Architected and administered the student council's Proxmox VE infrastructure and web services.",
+  description: "Developed council web services and administered Proxmox VE infrastructure.",
   title-link: "https://github.com/NTUCSIECouncil",
 )
 #resume-item[
-  - Migrated the Proxmox VE host's ZFS root pool from a three-disk stripe to a two-disk NVMe mirror with 12 minutes of VM downtime
-  - Configured daily VM snapshot backups and storage health alerts
+  - Migrated the Proxmox host from a three-disk ZFS stripe to an NVMe mirror with 12 minutes of VM downtime
   - Designed a multi-tenant VPS platform sharing one public IP using nftables and HAProxy, with firewall isolation and anti-spoofing
   - Automated tenant VM provisioning with cloud-init and Git-tracked configuration, including SSH keys and ZFS quotas
 ]
@@ -66,9 +66,9 @@
   description: "Built and operated an AI education platform for 3,000+ students.",
 )
 #resume-item[
-  - Operated Dockerized services on Railway with automated migrations and GitHub Actions CI for builds, unit tests, and E2E tests
-  - Automated daily PostgreSQL backups with offsite copies and failure alerts
-  - Reclaimed 29 GB of PostgreSQL storage by addressing TOAST bloat
+  - Built registration and operations workflows for course selection, transportation, meal planning, and automatic scheduling
+  - Developed a multi-tenant LINE Bot platform for student questions and AI-generated solutions
+  - Operated Dockerized services with GitHub Actions CI, automated database migrations, and daily offsite PostgreSQL backups
 ]
 
 #resume-entry(
@@ -88,7 +88,8 @@
   title-link: "https://github.com/OwoJudge-Team/OwoJudge",
 )
 #resume-item[
-  - Implemented submission handling, ranking, rejudging, and assignment management tools for instructors
+  - Implemented problem rendering, submission handling, ranking, rejudging, and assignment workflows
+  - Developed administrative interfaces and tools for problem authoring and assignment management
 ]
 
 #resume-entry(
@@ -99,7 +100,7 @@
   title-link: "https://github.com/CSIE-Challenge/Challenge2025",
 )
 #resume-item[
-  - Designed APIs for 100+ students to control game characters through code
+  - Implemented gameplay and UI systems, with APIs for 100+ students to control game characters through code
   - Established Git workflow and CI to support team collaboration and code quality
 ]
 
@@ -108,8 +109,8 @@
 #resume-item[
   - *Languages:* C/C++, Python, TypeScript, Kotlin, Bash
   - *Systems & Networking:* Linux, Proxmox VE, ZFS, systemd, nftables, HAProxy, Nginx, Tailscale
+  - *Development:* React/Next.js, Node.js, Express, PostgreSQL, Redis, Android SDK/AOSP, Jetpack Compose, Godot
   - *Containers & Automation:* Docker, Docker Compose, GitHub Actions, cloud-init
-  - *Backend & Data:* Node.js, Express, Next.js, PostgreSQL, Redis
 ]
 
 = Activities
